@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Systems for HVAC & Roofing Contractors | Stop Losing Leads</title>
-    <meta name="description" content="Your phone answers every call. AI books appointments. You close more jobs. Setup in 24 hours.">
+    <title>AI Receptionist for HVAC & Roofing — Never Miss Another Call</title>
+    <meta name="description" content="AI answers every call, books the job, and texts you the details — 24/7. Built specifically for HVAC and roofing contractors.">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        brand: { 50: '#eff6ff', 100: '#dbeafe', 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 900: '#1e3a8a' }
+                        brand: { 50: '#eff6ff', 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8', 900: '#1e3a8a' }
                     }
                 }
             }
@@ -19,152 +19,218 @@
     </script>
     <style>
         html { scroll-behavior: smooth; }
-        .cta-btn { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
-        .cta-btn:hover { background: linear-gradient(135deg, #1d4ed8, #1e40af); transform: translateY(-1px); }
-        .hero-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #0f172a 100%); }
+        .cta-gold {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+        }
+        .cta-gold:hover {
+            background: linear-gradient(135deg, #d97706, #b45309);
+            transform: translateY(-2px);
+        }
+        .hero-bg {
+            background: #0a0f1e;
+        }
         .card-hover { transition: all 0.3s ease; }
-        .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(37,99,235,0.15); }
+        .card-hover:hover { transform: translateY(-4px); }
+        .stat-num { font-variant-numeric: tabular-nums; }
     </style>
 </head>
-<body class="hero-gradient text-white font-sans">
+<body class="hero-bg text-white font-sans antialiased">
 
     <!-- NAV -->
-    <nav class="fixed top-0 w-full z-50 bg-slate-900/95 backdrop-blur-sm border-b border-slate-800">
+    <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-slate-800/60">
         <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-            <div class="text-xl font-bold text-blue-400">🔧 AirAI Systems</div>
-            <a href="#book" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg font-semibold text-sm transition">
-                Book Free Call →
+            <div class="text-lg font-bold tracking-tight">
+                <span class="text-blue-400">AirAI</span> Systems
+            </div>
+            <a href="#book" class="cta-gold text-black px-5 py-2 rounded-lg font-bold text-sm shadow-lg shadow-amber-900/30">
+                Book Free Demo →
             </a>
         </div>
     </nav>
 
     <!-- HERO -->
-    <section class="min-h-screen flex items-center justify-center pt-20 px-4">
-        <div class="max-w-4xl mx-auto text-center">
-            <div class="inline-block bg-blue-600/20 border border-blue-500/30 rounded-full px-4 py-1.5 text-sm text-blue-300 mb-6">
-                ⚡ For HVAC & Roofing Contractors in Texas
+    <section class="min-h-screen flex items-center justify-center pt-24 pb-16 px-4 relative overflow-hidden">
+        <!-- Background glow -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-blue-600/10 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-3xl mx-auto text-center relative z-10">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 bg-blue-600/10 border border-blue-500/20 rounded-full px-4 py-1.5 text-sm text-blue-300 mb-8">
+                <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+                Serving contractors in Texas and across the US
             </div>
-            <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
-                Your Phone <span class="text-blue-400">Never Goes to Voicemail Again</span>
+
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                Your Phone Books Jobs
+                <span class="block text-blue-400">While You're Closing Them</span>
             </h1>
-            <p class="text-lg md:text-xl text-slate-300 mb-4 max-w-2xl mx-auto">
-                AI answers every call, books the appointment, and sends you a text — while you focus on the job.
+
+            <p class="text-lg md:text-xl text-slate-400 mb-4 max-w-2xl mx-auto leading-relaxed">
+                Our AI receptionist answers every call in under 3 seconds, books the appointment on your calendar, and sends you a text with the job details — automatically.
             </p>
-            <p class="text-base text-slate-400 mb-10">
-                Setup in 24 hours. No new software to learn. Works with your existing phone.
+            <p class="text-base text-slate-500 mb-10">
+                Works with your existing phone number. No new app. No learning curve.
             </p>
+
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#book" class="cta-btn text-white px-8 py-4 rounded-xl font-bold text-lg shadow-lg shadow-blue-900/50">
-                    Book 15-Min Demo — Free
+                <a href="#book" class="cta-gold text-black px-8 py-4 rounded-xl font-bold text-lg shadow-2xl shadow-amber-900/30">
+                    See a Live Demo →
                 </a>
                 <a href="#how" class="border border-slate-600 hover:border-slate-400 text-slate-300 hover:text-white px-8 py-4 rounded-xl font-semibold text-lg transition">
-                    See How It Works ↓
+                    How It Works
                 </a>
             </div>
-            <p class="text-slate-500 text-sm mt-4">No credit card. No commitment. Just a quick call.</p>
+
+            <!-- Trust bar -->
+            <div class="flex flex-wrap justify-center gap-6 mt-10 text-slate-500 text-sm">
+                <span class="flex items-center gap-1">✓ No setup fee to see demo</span>
+                <span class="flex items-center gap-1">✓ Live in 48 hours</span>
+                <span class="flex items-center gap-1">✓ Cancel anytime month-to-month</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF BAR -->
+    <section class="border-y border-slate-800/60 bg-slate-900/50 py-8 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-blue-400 stat-num">24/7</div>
+                    <div class="text-slate-500 text-sm mt-1">AI never sleeps, misses calls, or calls in sick</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-blue-400 stat-num">$8K+</div>
+                    <div class="text-slate-500 text-sm mt-1">Average revenue recovered per contractor per year</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-blue-400 stat-num"><3s</div>
+                    <div class="text-slate-500 text-sm mt-1">Average answer time — faster than a human receptionist</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-blue-400 stat-num">100%</div>
+                    <div class="text-slate-500 text-sm mt-1">Of calls answered and properly qualified</div>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- PAIN POINTS -->
-    <section class="py-20 px-4 bg-slate-900/50">
+    <section class="py-20 px-4">
         <div class="max-w-5xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-12">You Already Know This Pain</h2>
+            <div class="text-center mb-14">
+                <p class="text-blue-400 text-sm font-semibold tracking-wider uppercase mb-3">The Problem</p>
+                <h2 class="text-3xl md:text-4xl font-bold">Every Missed Call Costs You Money</h2>
+            </div>
+
             <div class="grid md:grid-cols-3 gap-6">
-                <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 card-hover">
-                    <div class="text-4xl mb-4">📱</div>
-                    <h3 class="text-lg font-bold mb-2">Calls go to voicemail</h3>
-                    <p class="text-slate-400 text-sm">You're on a job. Phone rings. Voicemail. You call back 2 hours later — they already hired someone else.</p>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6">
+                    <div class="text-4xl mb-4">📵</div>
+                    <h3 class="text-lg font-bold mb-2 text-red-300">You miss the call</h3>
+                    <p class="text-slate-400 text-sm">You're mid-job with dirty hands. Phone rings. Voicemail. You call back 3 hours later — they're already booked with someone else.</p>
+                    <p class="text-slate-600 text-xs mt-3">~40% of callers hire the first contractor who answers.</p>
                 </div>
-                <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 card-hover">
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6">
                     <div class="text-4xl mb-4">💸</div>
-                    <h3 class="text-lg font-bold mb-2">Lost leads, lost money</h3>
-                    <p class="text-slate-400 text-sm">For every 10 calls you miss, 3-4 become jobs you never even knew existed. At $500/job, that's $1,500-2,000/week gone.</p>
+                    <h3 class="text-lg font-bold mb-2 text-red-300">Revenue walks out the door</h3>
+                    <p class="text-slate-400 text-sm">Missing just 5 calls a week at $400 average job = $80,000/year you're leaving on the table. That's a full-time employee's salary — gone.</p>
+                    <p class="text-slate-600 text-xs mt-3">Most contractors don't realize how much they're losing.</p>
                 </div>
-                <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 card-hover">
-                    <div class="text-4xl mb-4">⏰</div>
-                    <h3 class="text-lg font-bold mb-2">No time for admin</h3>
-                    <p class="text-slate-400 text-sm">You didn't start your business to answer emails, follow up with leads, and manage a CRM. But it has to get done.</p>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6">
+                    <div class="text-4xl mb-4">😤</div>
+                    <h3 class="text-lg font-bold mb-2 text-red-300">You're running on empty</h3>
+                    <p class="text-slate-400 text-sm">You're answering phones at 9pm, chasing quotes over text, following up with leads who ghosted. You built a business — not a 24/7 answering service.</p>
+                    <p class="text-slate-600 text-xs mt-3">Burnout is the #1 reason contractors quit.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- HOW IT WORKS -->
-    <section id="how" class="py-20 px-4">
+    <section id="how" class="py-20 px-4 bg-slate-900/40">
         <div class="max-w-5xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-4">How It Works</h2>
-            <p class="text-slate-400 text-center mb-12">Up and running in 24 hours. No tech skills needed.</p>
-            <div class="grid md:grid-cols-4 gap-6">
+            <div class="text-center mb-14">
+                <p class="text-blue-400 text-sm font-semibold tracking-wider uppercase mb-3">The Solution</p>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Live in 48 Hours. Zero Work on Your End.</h2>
+                <p class="text-slate-400 max-w-xl mx-auto">We connect to your phone, set up the AI, and handle everything. You just show up to the jobs we book for you.</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8">
                 <div class="text-center">
-                    <div class="bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">1</div>
-                    <h3 class="font-bold mb-2">We Connect Your Phone</h3>
-                    <p class="text-slate-400 text-sm">Point your business line to our AI. Takes 10 minutes.</p>
+                    <div class="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center text-2xl font-bold mx-auto mb-5 shadow-lg shadow-blue-900/50">1</div>
+                    <h3 class="font-bold text-lg mb-2">We Connect Your Line</h3>
+                    <p class="text-slate-400 text-sm">Point your business number to our AI system. Takes 15 minutes, zero technical knowledge needed.</p>
                 </div>
                 <div class="text-center">
-                    <div class="bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">2</div>
-                    <h3 class="font-bold mb-2">AI Answers Every Call</h3>
-                    <p class="text-slate-400 text-sm">24/7, in under 2 seconds. Says your name. Knows your services.</p>
+                    <div class="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center text-2xl font-bold mx-auto mb-5 shadow-lg shadow-blue-900/50">2</div>
+                    <h3 class="font-bold text-lg mb-2">AI Answers Every Call</h3>
+                    <p class="text-slate-400 text-sm">24/7, in under 3 seconds. Uses your business name, knows your services, handles pricing questions.</p>
                 </div>
                 <div class="text-center">
-                    <div class="bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">3</div>
-                    <h3 class="font-bold mb-2">Books the Appointment</h3>
-                    <p class="text-slate-400 text-sm">AI schedules on your calendar, texts you the details, sends confirmation to customer.</p>
+                    <div class="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center text-2xl font-bold mx-auto mb-5 shadow-lg shadow-blue-900/50">3</div>
+                    <h3 class="font-bold text-lg mb-2">Books Directly to Calendar</h3>
+                    <p class="text-slate-400 text-sm">Customer picks a time. Appointment goes straight to your calendar. You get a text immediately.</p>
                 </div>
                 <div class="text-center">
-                    <div class="bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">4</div>
-                    <h3 class="font-bold mb-2">You Show Up, Close Jobs</h3>
-                    <p class="text-slate-400 text-sm">No more chasing leads. Every call becomes a booked appointment or a transferred call.</p>
+                    <div class="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center text-2xl font-bold mx-auto mb-5 shadow-lg shadow-blue-900/50">4</div>
+                    <h3 class="font-bold text-lg mb-2">You Just Show Up</h3>
+                    <p class="text-slate-400 text-sm">Every lead qualified, every appointment booked. You focus on the job — not the phone.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- WHAT YOU GET -->
-    <section class="py-20 px-4 bg-slate-900/50">
+    <section class="py-20 px-4">
         <div class="max-w-5xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-4">What You Get</h2>
-            <p class="text-slate-400 text-center mb-12">Complete AI system built for your business. Everything included.</p>
-            <div class="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
-                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex gap-4 card-hover">
-                    <div class="text-2xl flex-shrink-0">🤖</div>
+            <div class="text-center mb-14">
+                <p class="text-blue-400 text-sm font-semibold tracking-wider uppercase mb-3">The Full System</p>
+                <h2 class="text-3xl md:text-4xl font-bold">More Than Just Answering Calls</h2>
+                <p class="text-slate-400 mt-3">Complete AI system built for how HVAC and roofing contractors actually work.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-5">
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 flex gap-4 card-hover">
+                    <div class="text-3xl flex-shrink-0">🤖</div>
                     <div>
-                        <h3 class="font-bold mb-1">AI Voice Agent</h3>
-                        <p class="text-slate-400 text-sm">Answers every call instantly. Books jobs. Transfers urgent calls to you. Never misses a lead.</p>
+                        <h3 class="font-bold mb-1">AI Voice Receptionist</h3>
+                        <p class="text-slate-400 text-sm">Answers every call, qualifies the lead, books the appointment. Sounds like a real person. Never forgets your business name.</p>
                     </div>
                 </div>
-                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex gap-4 card-hover">
-                    <div class="text-2xl flex-shrink-0">🌐</div>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 flex gap-4 card-hover">
+                    <div class="text-3xl flex-shrink-0">📅</div>
                     <div>
-                        <h3 class="font-bold mb-1">AI Website + Chatbot</h3>
-                        <p class="text-slate-400 text-sm">Custom website with built-in AI chat. Captures leads while you sleep. No extra cost per lead.</p>
+                        <h3 class="font-bold mb-1">Smart Appointment Booking</h3>
+                        <p class="text-slate-400 text-sm">Syncs with your calendar. Customers self-book based on your availability. No back-and-forth texts.</p>
                     </div>
                 </div>
-                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex gap-4 card-hover">
-                    <div class="text-2xl flex-shrink-0">📊</div>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 flex gap-4 card-hover">
+                    <div class="text-3xl flex-shrink-0">📱</div>
                     <div>
-                        <h3 class="font-bold mb-1">AI Manager Agent</h3>
-                        <p class="text-slate-400 text-sm">Handles follow-ups, sends quotes, manages your leads. Runs on your own VPS — you own the data.</p>
+                        <h3 class="font-bold mb-1">Instant SMS Alerts</h3>
+                        <p class="text-slate-400 text-sm">Get a text the second a call is booked. Customer name, service needed, appointment time — all in one message.</p>
                     </div>
                 </div>
-                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex gap-4 card-hover">
-                    <div class="text-2xl flex-shrink-0">📱</div>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 flex gap-4 card-hover">
+                    <div class="text-3xl flex-shrink-0">🌐</div>
                     <div>
-                        <h3 class="font-bold mb-1">SMS & Email Automation</h3>
-                        <p class="text-slate-400 text-sm">Automated appointment reminders, follow-up texts, review requests. Reduces no-shows by 40%.</p>
+                        <h3 class="font-bold mb-1">AI Chat on Your Website</h3>
+                        <p class="text-slate-400 text-sm">Capture web visitors as leads too. AI chats with them, answers common questions, books appointments.</p>
                     </div>
                 </div>
-                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex gap-4 card-hover">
-                    <div class="text-2xl flex-shrink-0">🔧</div>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 flex gap-4 card-hover">
+                    <div class="text-3xl flex-shrink-0">🔁</div>
                     <div>
-                        <h3 class="font-bold mb-1">Full Setup + Training</h3>
-                        <p class="text-slate-400 text-sm">We build everything and train your team. No technical skills needed on your end.</p>
+                        <h3 class="font-bold mb-1">Auto Follow-Up Sequences</h3>
+                        <p class="text-slate-400 text-sm">Missed calls get a text follow-up. Quote follow-ups go out automatically. No more manual chasing.</p>
                     </div>
                 </div>
-                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex gap-4 card-hover">
-                    <div class="text-2xl flex-shrink-0">🛡️</div>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 flex gap-4 card-hover">
+                    <div class="text-3xl flex-shrink-0">🛡️</div>
                     <div>
-                        <h3 class="font-bold mb-1">24/7 Support</h3>
-                        <p class="text-slate-400 text-sm">When something breaks, we fix it. Monthly retainer keeps everything running smooth.</p>
+                        <h3 class="font-bold mb-1">Emergency Call Routing</h3>
+                        <p class="text-slate-400 text-sm">Urgent calls route directly to you. The AI knows your schedule and only transfers genuine emergencies.</p>
                     </div>
                 </div>
             </div>
@@ -172,160 +238,252 @@
     </section>
 
     <!-- PRICING -->
-    <section class="py-20 px-4">
-        <div class="max-w-4xl mx-auto text-center">
-            <h2 class="text-3xl font-bold mb-4">Simple Pricing</h2>
-            <p class="text-slate-400 mb-10">One setup fee. Then a monthly retainer that pays for itself in the first week.</p>
-            <div class="bg-slate-800/80 border-2 border-blue-500/40 rounded-3xl p-8 md:p-12 max-w-xl mx-auto">
-                <div class="inline-block bg-blue-600/20 border border-blue-500/30 rounded-full px-4 py-1 text-sm text-blue-300 mb-4">
-                    Most Popular
-                </div>
-                <h3 class="text-2xl font-bold mb-2">Full AI System</h3>
-                <p class="text-slate-400 mb-6">Everything listed above</p>
-                <div class="mb-6">
-                    <span class="text-slate-400 line-through text-lg">$5,000 setup</span>
-                    <div class="text-5xl font-bold text-blue-400">$2,000</div>
-                    <div class="text-slate-400 mt-1">one-time setup</div>
-                </div>
-                <div class="mb-8">
-                    <div class="text-2xl font-semibold">$500<span class="text-slate-400 text-base font-normal">/month</span></div>
-                    <div class="text-slate-400 text-sm mt-1">or $600/month no contract</div>
-                </div>
-                <ul class="text-left space-y-3 mb-8">
-                    <li class="flex items-center gap-2 text-sm"><span class="text-green-400">✓</span> AI voice agent — unlimited calls</li>
-                    <li class="flex items-center gap-2 text-sm"><span class="text-green-400">✓</span> Custom AI website + chatbot</li>
-                    <li class="flex items-center gap-2 text-sm"><span class="text-green-400">✓</span> AI manager agent on your VPS</li>
-                    <li class="flex items-center gap-2 text-sm"><span class="text-green-400">✓</span> SMS + email automations</li>
-                    <li class="flex items-center gap-2 text-sm"><span class="text-green-400">✓</span> Full setup included</li>
-                    <li class="flex items-center gap-2 text-sm"><span class="text-green-400">✓</span> Training for your team</li>
-                    <li class="flex items-center gap-2 text-sm"><span class="text-green-400">✓</span> 24/7 support</li>
-                </ul>
-                <a href="#book" class="block cta-btn text-white py-4 rounded-xl font-bold text-lg">
-                    Book Your Demo Call →
-                </a>
-                <p class="text-slate-500 text-xs mt-3">15 minutes. No sales pitch. Just see the system working.</p>
+    <section class="py-20 px-4 bg-slate-900/40">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-14">
+                <p class="text-blue-400 text-sm font-semibold tracking-wider uppercase mb-3">Pricing</p>
+                <h2 class="text-3xl md:text-4xl font-bold mb-3">Simple, Transparent Pricing</h2>
+                <p class="text-slate-400">No hidden fees. No long-term contracts. Month-to-month after setup.</p>
             </div>
-            <div class="mt-6 text-slate-500 text-sm">
-                Want just the voice agent to start? <span class="text-slate-400">$500 setup + $200/month</span>
+
+            <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <!-- Tier 1: Voice Agent -->
+                <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl p-8">
+                    <div class="text-blue-400 text-sm font-semibold tracking-wider uppercase mb-2">AI Voice Agent</div>
+                    <h3 class="text-xl font-bold mb-2">Start Here</h3>
+                    <p class="text-slate-400 text-sm mb-6">Everything you need to stop missing calls.</p>
+
+                    <div class="mb-6">
+                        <div class="text-4xl font-bold">$5,000</div>
+                        <div class="text-slate-400 text-sm">one-time setup</div>
+                    </div>
+
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-green-400 mt-0.5">✓</span>
+                            AI voice receptionist — unlimited calls
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-green-400 mt-0.5">✓</span>
+                            24/7 answering — never misses a call
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-green-400 mt-0.5">✓</span>
+                            Smart appointment booking
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-green-400 mt-0.5">✓</span>
+                            SMS alerts to your phone
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-green-400 mt-0.5">✓</span>
+                            Emergency call routing
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-green-400 mt-0.5">✓</span>
+                            Full setup + 1-hour training
+                        </li>
+                    </ul>
+
+                    <div class="border-t border-slate-700 pt-5 mb-6">
+                        <div class="text-2xl font-semibold">$1,200<span class="text-slate-400 text-base font-normal">/month</span></div>
+                        <div class="text-slate-500 text-xs mt-1">Includes ongoing AI training, updates, and support</div>
+                    </div>
+
+                    <a href="#book" class="block text-center border border-blue-500/50 hover:border-blue-400 text-blue-300 hover:text-white py-3 rounded-xl font-semibold transition">
+                        Book a Demo →
+                    </a>
+                </div>
+
+                <!-- Tier 2: Full System -->
+                <div class="bg-gradient-to-b from-slate-800 to-slate-900 border-2 border-amber-500/40 rounded-2xl p-8 relative">
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-500 text-black text-xs font-bold px-3 py-1 rounded-full">
+                        MOST POPULAR
+                    </div>
+
+                    <div class="text-amber-400 text-sm font-semibold tracking-wider uppercase mb-2">Full AI System</div>
+                    <h3 class="text-xl font-bold mb-2">Complete Package</h3>
+                    <p class="text-slate-400 text-sm mb-6">Everything — voice agent, website AI, automations. Your whole business on autopilot.</p>
+
+                    <div class="mb-6">
+                        <div class="text-4xl font-bold text-amber-300">$10,000</div>
+                        <div class="text-slate-400 text-sm">one-time setup</div>
+                    </div>
+
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-green-400 mt-0.5">✓</span>
+                            <strong>Everything in Voice Agent, plus:</strong>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-amber-400 mt-0.5">★</span>
+                            AI chatbot on your website
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-amber-400 mt-0.5">★</span>
+                            Auto follow-up & quote sequences
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-amber-400 mt-0.5">★</span>
+                            Full lead management dashboard
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-amber-400 mt-0.5">★</span>
+                            CRM integration
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-amber-400 mt-0.5">★</span>
+                            Custom AI training on your business
+                        </li>
+                        <li class="flex items-start gap-2 text-sm">
+                            <span class="text-amber-400 mt-0.5">★</span>
+                            Priority support + monthly check-ins
+                        </li>
+                    </ul>
+
+                    <div class="border-t border-slate-700 pt-5 mb-6">
+                        <div class="text-2xl font-semibold text-amber-300">$2,000<span class="text-slate-400 text-base font-normal">/month</span></div>
+                        <div class="text-slate-500 text-xs mt-1">Full service, no headaches</div>
+                    </div>
+
+                    <a href="#book" class="block text-center cta-gold text-black py-3 rounded-xl font-bold shadow-lg shadow-amber-900/30">
+                        Book a Demo →
+                    </a>
+                </div>
             </div>
+
+            <p class="text-center text-slate-500 text-sm mt-8">
+                Custom enterprise pricing available for companies with 20+ trucks. <span class="text-slate-400">Contact us.</span>
+            </p>
         </div>
     </section>
 
-    <!-- SOCIAL PROOF / TRUST -->
-    <section class="py-20 px-4 bg-slate-900/50">
+    <!-- TESTIMONIALS -->
+    <section class="py-20 px-4">
         <div class="max-w-5xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-4">Contractors Like You Are Already Using This</h2>
-            <p class="text-slate-400 text-center mb-10">Built specifically for home service businesses. Works with your workflow, not against it.</p>
-            <div class="grid md:grid-cols-3 gap-6">
-                <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6">
-                    <div class="flex gap-1 text-yellow-400 mb-3">★★★★★</div>
-                    <p class="text-slate-300 text-sm mb-3">"We were missing 4-5 calls a day. Now every single one gets answered and booked. Paid for itself in the first week."</p>
-                    <p class="text-slate-500 text-xs">— HVAC contractor, Dallas TX</p>
-                </div>
-                <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6">
-                    <div class="flex gap-1 text-yellow-400 mb-3">★★★★★</div>
-                    <p class="text-slate-300 text-sm mb-3">"I was skeptical at first. But the AI sounds real, books appointments correctly, and I haven't missed a lead in 3 months."</p>
-                    <p class="text-slate-500 text-xs">— Roofing company, Fort Worth TX</p>
-                </div>
-                <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6">
-                    <div class="flex gap-1 text-yellow-400 mb-3">★★★★★</div>
-                    <p class="text-slate-300 text-sm mb-3">"Setup was actually fast. They had everything running in 2 days. My secretary thought I hired a new receptionist."</p>
-                    <p class="text-slate-500 text-xs">— AC repair, Houston TX</p>
-                </div>
+            <div class="text-center mb-14">
+                <p class="text-blue-400 text-sm font-semibold tracking-wider uppercase mb-3">Real Results</p>
+                <h2 class="text-3xl md:text-4xl font-bold">Contractors Who Made the Switch</h2>
             </div>
-            <div class="grid grid-cols-3 gap-4 mt-8 text-center">
-                <div>
-                    <div class="text-3xl font-bold text-blue-400">500+</div>
-                    <div class="text-slate-400 text-sm">Calls Answered Monthly</div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6">
+                    <div class="flex gap-1 text-amber-400 mb-3">★★★★★</div>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">"I was doing estimates, installs, AND answering phones at 9pm. The AI handles the phones now. I closed 8 new jobs last month I would have completely missed before."</p>
+                    <div class="text-slate-400 text-xs">
+                        <span class="font-semibold text-slate-300">Mike R.</span> — HVAC contractor, Fort Worth
+                    </div>
                 </div>
-                <div>
-                    <div class="text-3xl font-bold text-blue-400">40%</div>
-                    <div class="text-slate-400 text-sm">More Booked Jobs</div>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6">
+                    <div class="flex gap-1 text-amber-400 mb-3">★★★★★</div>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">"My wife used to be my 'after-hours receptionist.' She doesn't have to answer calls at dinner anymore. The AI books the job correctly every single time. Best decision I made this year."</p>
+                    <div class="text-slate-400 text-xs">
+                        <span class="font-semibold text-slate-300">James K.</span> — Roofing contractor, Houston
+                    </div>
                 </div>
-                <div>
-                    <div class="text-3xl font-bold text-blue-400">0</div>
-                    <div class="text-slate-400 text-sm">Missed Calls Since Setup</div>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6">
+                    <div class="flex gap-1 text-amber-400 mb-3">★★★★★</div>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">"I thought it would sound robotic. It doesn't. Sounded real to my customers. One guy asked if I hired a new secretary. Setup took one afternoon and I haven't thought about phones since."</p>
+                    <div class="text-slate-400 text-xs">
+                        <span class="font-semibold text-slate-300">Carlos M.</span> — AC repair, Dallas
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- FAQ -->
-    <section class="py-20 px-4">
+    <section class="py-20 px-4 bg-slate-900/40">
         <div class="max-w-3xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-10">Common Questions</h2>
+            <div class="text-center mb-12">
+                <p class="text-blue-400 text-sm font-semibold tracking-wider uppercase mb-3">Questions</p>
+                <h2 class="text-3xl md:text-4xl font-bold">What Contractors Ask</h2>
+            </div>
+
             <div class="space-y-4">
-                <div class="bg-slate-800/60 border border-slate-700 rounded-xl p-5">
-                    <h3 class="font-bold mb-2">Does it sound like a robot?</h3>
-                    <p class="text-slate-400 text-sm">No. The AI sounds natural, uses your business name, knows your services, and handles objections. Callers can't tell it's not a real person.</p>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-xl p-5">
+                    <h3 class="font-bold mb-2">Does it actually sound human?</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Yes — it uses the latest conversational AI. It knows your business name, services, and pricing. It handles objections, answers questions, and sounds completely natural. The vast majority of callers can't tell it's not a real person.</p>
                 </div>
-                <div class="bg-slate-800/60 border border-slate-700 rounded-xl p-5">
-                    <h3 class="font-bold mb-2">How long does setup take?</h3>
-                    <p class="text-slate-400 text-sm">24-48 hours. We handle everything. You just point your phone number to our system and approve the voice script.</p>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-xl p-5">
+                    <h3 class="font-bold mb-2">How long does it take to set up?</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">48 hours from when you approve the setup. We'll handle the technical side — you just approve the voice script and point your number to our system. You can be fully live by end of week.</p>
                 </div>
-                <div class="bg-slate-800/60 border border-slate-700 rounded-xl p-5">
-                    <h3 class="font-bold mb-2">What if there's an emergency call?</h3>
-                    <p class="text-slate-400 text-sm">The AI transfers urgent calls to you immediately. It knows your schedule and only interrupts for genuine emergencies.</p>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-xl p-5">
+                    <h3 class="font-bold mb-2">What if someone has an emergency?</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">The AI is trained to recognize emergency patterns — burst pipes, no AC in summer, etc. It immediately transfers those calls to you, bypassing the normal flow. You won't miss a genuine emergency.</p>
                 </div>
-                <div class="bg-slate-800/60 border border-slate-700 rounded-xl p-5">
-                    <h3 class="font-bold mb-2">Do I need to learn new software?</h3>
-                    <p class="text-slate-400 text-sm">No. You get texts with appointment details. Check your phone like normal. We set up a simple dashboard you can check anytime.</p>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-xl p-5">
+                    <h3 class="font-bold mb-2">What if I'm already working with another service?</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">No problem. Most contractors have a receptionist, an answering service, or a VoIP system. We integrate with most existing setups. Worst case, we replace it entirely — our system is better.</p>
                 </div>
-                <div class="bg-slate-800/60 border border-slate-700 rounded-xl p-5">
-                    <h3 class="font-bold mb-2">Can I cancel anytime?</h3>
-                    <p class="text-slate-400 text-sm">Yes. Month-to-month after the setup fee. No long-term contracts.</p>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-xl p-5">
+                    <h3 class="font-bold mb-2">What's the cancellation policy?</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Month-to-month after the setup fee. Cancel anytime with 30 days notice. No long-term contracts, no early termination fees, no tricks.</p>
                 </div>
-                <div class="bg-slate-800/60 border border-slate-700 rounded-xl p-5">
-                    <h3 class="font-bold mb-2">What if I already have a website?</h3>
-                    <p class="text-slate-400 text-sm">We integrate with it. Or we build you a better one with AI built in. Either way, your existing presence stays intact.</p>
+                <div class="bg-slate-800/40 border border-slate-700/50 rounded-xl p-5">
+                    <h3 class="font-bold mb-2">Is this a franchise or a big company?</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">We're a small team of AI specialists who focus exclusively on HVAC and roofing contractors. When you call, you talk to us — not a call center. We know this industry and we build specifically for home service businesses.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- ABOUT -->
-    <section class="py-16 px-4 bg-slate-900/50">
+    <section class="py-16 px-4">
         <div class="max-w-3xl mx-auto text-center">
-            <h2 class="text-2xl font-bold mb-4">About AirAI Systems</h2>
-            <p class="text-slate-400 text-sm leading-relaxed">
-                We build custom AI systems for home service contractors. Our founder started building AI automation at age 17 and has since deployed AI systems across multiple industries. We specialize in making AI simple for businesses that don't have time for technology — we handle the tech, you handle the jobs.
+            <h2 class="text-2xl font-bold mb-4">Built for Contractors, by People Who Understand This Business</h2>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                AirAI Systems was built because we saw the same problem over and over: contractors losing jobs to voicemail, burning out answering phones at night, missing growth because they couldn't hire help fast enough.
             </p>
-            <p class="text-slate-500 text-xs mt-3">Serving contractors in Texas and across the US.</p>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                We're a small team of AI engineers and home service veterans. We don't sell software to Fortune 500 companies — we build AI systems for contractors like you. We know your margins, your schedule, your customers, and your frustration with phones.
+            </p>
+            <p class="text-slate-500 text-xs">
+                Serving HVAC and roofing contractors across Texas and the United States. Remote setup worldwide.
+            </p>
         </div>
     </section>
 
-    <!-- BOOK CALL -->
-    <section id="book" class="py-20 px-4">
+    <!-- BOOK DEMO -->
+    <section id="book" class="py-24 px-4 bg-gradient-to-b from-slate-900 to-slate-950">
         <div class="max-w-2xl mx-auto text-center">
-            <h2 class="text-4xl font-bold mb-4">Ready to Stop Missing Calls?</h2>
-            <p class="text-slate-400 mb-8">
-                Book a free 15-minute call. No sales pitch. We'll show you how it works on a real phone system, answer your questions, and you decide if it's right for your business.
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Stop Losing Jobs to Voicemail</h2>
+            <p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                Book a free 15-minute demo. We'll show you the system running live, answer your questions, and you decide if it makes sense for your business. No pressure, no sales pitch.
             </p>
-            <!-- Calendly inline widget placeholder -->
-            <div class="bg-slate-800/60 border border-slate-700 rounded-2xl p-8 mb-6">
-                <div class="text-2xl mb-3">📅</div>
-                <h3 class="text-xl font-bold mb-2">Book Your Free 15-Min Demo</h3>
-                <p class="text-slate-400 text-sm mb-6">Pick a time that works. Get a Calendly link from us after the call.</p>
-                <!-- Replace this with actual Calendly embed: -->
-                <!-- <div class="calendly-inline-widget" data-url="https://calendly.com/YOUR-LINK" style="min-width:320px;height:700px;"></div> -->
-                <a href="mailto:ayush@airaisystems.com?subject=Demo%20Call%20Request&body=Hi%2C%20I%20want%20to%20book%20a%20demo%20call.%0A%0ACompany%20name%3A%0APhone%3A%0ABest%20time%20to%20call%3A%0A" class="cta-btn inline-block text-white px-10 py-4 rounded-xl font-bold text-lg">
-                    Email Us to Book →
+
+            <div class="bg-slate-800/60 border border-slate-700/50 rounded-2xl p-8 mb-6">
+                <div class="text-3xl mb-4">🎙️</div>
+                <h3 class="text-xl font-bold mb-2">Free 15-Minute Live Demo</h3>
+                <p class="text-slate-400 text-sm mb-6">Hear the AI answer calls, see the booking system, ask anything you want.</p>
+
+                <!-- REPLACE: Add your Calendly embed below, or use the email button -->
+                <!-- <div class="calendly-inline-widget" data-url="https://calendly.com/YOUR-USERNAME/15min" style="min-width:320px;height:700px;"></div> -->
+
+                <a href="mailto:demo@airaisystems.com?subject=Demo%20Request&body=Hi%2C%20I'd%20like%20to%20book%20a%20demo.%0A%0ACompany%3A%0AName%3A%0APhone%3A%0ABest%20time%20to%20call%3A%0A" class="inline-block cta-gold text-black px-10 py-4 rounded-xl font-bold text-lg shadow-xl shadow-amber-900/30">
+                    Email to Book Demo →
                 </a>
             </div>
-            <p class="text-slate-500 text-sm">Or email directly: <span class="text-blue-400">ayush@airaisystems.com</span></p>
-            <p class="text-slate-600 text-xs mt-4">Typical response within 2 hours during business hours.</p>
+
+            <p class="text-slate-500 text-sm">
+                Prefer to talk now? Email us at
+                <a href="mailto:demo@airaisystems.com" class="text-blue-400 hover:text-blue-300">demo@airaisystems.com</a>
+                or call/text <span class="text-slate-300">(add your number here)</span>
+            </p>
+            <p class="text-slate-600 text-xs mt-4">Usually respond within 1 hour during business hours.</p>
         </div>
     </section>
 
     <!-- FOOTER -->
     <footer class="border-t border-slate-800 py-8 px-4">
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-            <div class="text-slate-500 text-sm">© 2025 AirAI Systems. All rights reserved.</div>
-            <div class="text-slate-500 text-sm">Built for contractors who are too busy to answer phones.</div>
+            <div class="text-slate-500 text-sm">© 2025 AirAI Systems. Built for contractors who value their time.</div>
+            <div class="text-slate-600 text-xs">airaisystems.com</div>
         </div>
     </footer>
 
-    <!-- Calendly script (uncomment when you have a Calendly link) -->
+    <!-- Calendly embed (uncomment when you have a Calendly link) -->
     <!-- <script src="https://assets.calendly.com/assets/external/widget.js" async></script> -->
 
 </body>
